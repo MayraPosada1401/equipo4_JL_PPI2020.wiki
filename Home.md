@@ -1,10 +1,10 @@
-Proyecto 
+# Proyecto 
 
-Resumen del proyecto (Abstrac)
-Funcioanmiento, que se hace...
+## Resumen del proyecto (Abstract)
+Funcionamiento, que se hace...
 
-Autores
-Karol Cuellar
-Mariana Soto
-Dahiana Restrepo
-Mayra Posada
+## Autores
+* Karol _Cuellar_
+* Mariana Soto
+* Dahiana _Restrepo_
+* Mayra Posada
