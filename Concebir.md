@@ -1,5 +1,6 @@
-* Título del proyecto 
+* ECOAGRO
 * Diagrama de Espina de Pescado 
+![](https://drive.google.com/file/d/1eQQNGYBwssterZGG8Ll3hvWOvsoPMFrL/view?usp=sharing)
 * Declaración de la situación del problema 
 * Identificación de los interesados 
 * Visión del Producto 
