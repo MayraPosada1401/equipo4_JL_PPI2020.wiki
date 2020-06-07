@@ -6,7 +6,7 @@ https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Espina.png
 
 ## Identificación de los interesados 
 https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/INTERESADOS2.png
-
+https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/INTERESADOS4.png
 
 ## Visión del Producto 
 ### Es un _servicio_, porque se fundamenta en un bien social, dirigido para un público sectorial que tiene la necesidad de comercializar sus productos en un mercado justo. EcoAgro es un producto que brinda un bienestar económico y la mejoría de la calidad de vida de ambas partes (campesino y comprador); que trae como beneficio para el campesino unos mayores ingresos de sustentación y en el comprador un precio asequible con un punto de valoración en calidad del producto; a diferencia de los intermediarios los cuales interfieren en la comercialización de una manera no justa, sacando ellos el mayor provecho y afectando a los usuarios. Nuestro servicio se diferencia ya que no se esta buscando un interés económico sino un impacto social en fortalecimiento del sector agrícola.
