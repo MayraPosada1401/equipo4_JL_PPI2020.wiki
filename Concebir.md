@@ -16,6 +16,4 @@
 
 **Pitch** de Identificación del problema a resolver (22/Jun-26/Jun):
 
-**Informe:** Declaración del problema e identificación de la solución - Tablero Scrum
-
 Módulos Responsables: IR
