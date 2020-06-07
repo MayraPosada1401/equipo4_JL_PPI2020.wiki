@@ -15,5 +15,3 @@
 * Validación con al menos 5 usuarios.
 
 **Pitch** de Identificación del problema a resolver (22/Jun-26/Jun):
-
-Módulos Responsables: IR
