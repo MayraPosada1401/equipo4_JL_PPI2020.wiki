@@ -6,6 +6,7 @@
 
 ## Identificación de los interesados 
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Dahia%20(2).png)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/mayra%20(2).png)
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/karol%20(2).png)
 
 ## Visión del Producto 
