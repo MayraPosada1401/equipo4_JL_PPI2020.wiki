@@ -1,6 +1,6 @@
 * ECOAGRO
 * Diagrama de Espina de Pescado 
-![](https://drive.google.com/file/d/1eQQNGYBwssterZGG8Ll3hvWOvsoPMFrL/view?usp=sharing)
+https://raw.githubusercontent.com/MayraPosada1401/equipo4_JL_PPI2020/wiki/Cocebir/_edit
 * Declaración de la situación del problema 
 * Identificación de los interesados 
 * Visión del Producto 
