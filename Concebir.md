@@ -14,7 +14,7 @@
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/soto%20(2).png)
 ## Visión del Producto : Servicio
 
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/vision%20(2).png)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/camina%20(2).png)
 
 * Validación con al menos 5 usuarios.
 
