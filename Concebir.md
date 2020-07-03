@@ -38,7 +38,7 @@
   <tr>
     <td> Gladis Elena Álvarez Diosa</td>
     <td> Independiente y consumidora </td>
-    <td>img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmgladis%20(2).png"</td>
+    <td></td>
     <td> Es importante porque dará apertura al campo del saber campesino, va a permitir que conozcamos más del agro y como se dan los procesos de los 
     diferentes productos que están en los mercados.</td>
     <td> Al campesino y compradas, por supuesto a los usuarios porque podremos estar más informados de los procesos de calidad de los productos que 
@@ -48,7 +48,7 @@
   <tr>
     <td> Fabiola Narváez</td>
     <td> Psicóloga y administradora agrícola </td>
-    <td>img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmcamila%20(2).png"</td>
+    <td></td>
     <td> Considero que el acompañamiento que proporcionaran entidades especialidades será una gran iniciativa, pues el campesino se siente muy vulnerable 
     en cuestión de apoyo para el desarrollo de sus productos</td>
     <td> Pienso que a un público en general, pues el proyecto busca dar un apoyo a los diferentes individuos y el campo colombiano es un sector de suma 
