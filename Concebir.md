@@ -108,7 +108,7 @@
     <td> Realmente no tengo alguna, pues siento que lo que posee y la forma de manejo del prototipo es muy acorde a las necesidades del mundo agrario</td>
   </tr>
 
-  <tr background-color= blue>
+  <tr style= "background-color= blue">
     <td> Fabiola Narváez</td>
     <td> Psicóloga y administradora agrícola </td>
     <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmfabiola%20(2).png"></td>
