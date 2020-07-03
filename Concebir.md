@@ -19,7 +19,12 @@
 ## Validación de usuarios
 <style>
 .img{
-height:300px;}
+display:inline-block;
+margin: auto;
+background-color:#D2F7FB  ;
+box-sizing: border-box 2px;
+padding: 40px;
+margin-bottom:106px;}
 </style>
 <table>
   <tr>
