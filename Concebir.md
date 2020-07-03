@@ -28,7 +28,7 @@
   <tr>
     <td> Jesús María Posada Linares </td>
     <td>Agricultor </td>
-    <td>![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmjesus%20(2).png)</td>
+    <td><img src=""</td>
     <td> Porque va a permitir expandir los mercados y que el campesino establezca una relación directa con el comprador, rompiendo esos vínculos pactados 
     durante tanto tiempo. </td>
     <td> Nosotros los campesinos y los compradores, pues al eliminar a los intermediarios de los mercados podremos hacer ventas directas que nos permitan 
