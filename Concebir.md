@@ -16,7 +16,7 @@
 
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/camina%20(2).png)
 
-## Validación de usuarios
+## Validación de usuarios 1
 <!DOCTYPE html>
 <head>
 
@@ -68,6 +68,68 @@
     el acudir y acceder a estos principalmente por estar en la ciudad</td>
     <td> Especialmente el campesino, la razón es que él se ha visto por afectado por la baja demanda de sus productos y por esto debe usar 
     intermediarios, con el proyecto esto se puede disolver </td>
+  </tr>
+
+  <tr>
+    <td> Johana Posada Álvarez </td>
+    <td> Ingeniera financiera de riesgos y consumidora agraria </td>
+    <td ><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmcamila%20(2).png"></td>
+    <td> La idea del proyecta abarca a toda la población en general  o se centra solo en algunos y esos es muy importante porque la economía y enseñanza 
+    agraria somos todos los que conformamos una sociedad.</td>
+    <td> Considero que un público en general, el campesino obtendrá un precio justo por sus producidos, el comprador un precio accesible y la canasta 
+    familiar podrá acceder a estos por un buen precio.</td>
+  </tr>
+
+</table>
+</body>
+</html>
+
+## Validación de usuarios 2
+<!DOCTYPE html>
+<head>
+
+</head>
+<body>
+<table>
+  <tr>
+    <th>Nombre de usuario</th>
+    <th>Cargo</th>
+    <th>Firma</th>
+    <th> ¿Es claro como el prototipo soluciona el problema? </th>
+    <th> ¿Tiene sugerencias de cómo se usa este prototipo?</th>
+  </tr>
+  <tr>
+    <td> Jesús María Posada Linares </td>
+    <td>Agricultor </td>
+    <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmjesus%20(2).png"</td>
+    <td> Las integrantes del proyecto ya me explicaron un poco del aplicativo y considero que si va a permitir solucionar esa problemática de la poca comercialización de productos </td>
+    <td> Considero que al ser tan interactivo, puede ser un medio de aprender más del sector agrícola y dejar a un lado cada uno de esos tabús sociales que han primado durante tanto tiempo en cuestión del campo </td>
+  </tr>
+
+  <tr>
+    <td> Gladis Elena Álvarez Diosa</td>
+    <td> Independiente y consumidora </td>
+    <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmgladis%20(2).png"></td>
+    <td> Es importante porque dará apertura al campo del saber campesino, va a permitir que conozcamos más del agro y como se dan los procesos de los 
+    diferentes productos que están en los mercados.</td>
+    <td> Al campesino y compradas, por supuesto a los usuarios porque podremos estar más informados de los procesos de calidad de los productos que 
+    cultivan ellos.</td>
+  </tr>
+
+  <tr>
+    <td> Fabiola Narváez</td>
+    <td> Psicóloga y administradora agrícola </td>
+    <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmfabiola%20(2).png"></td>
+    <td> Me parece claro y considero que si cubre ese problema al igual que muestra el interés no únicamente de fortalecimiento de mercados sino de enseñanza hacia todo publico</td>
+    <td> Realmente no tengo alguna, pues siento que lo que posee y la forma de manejo del prototipo es muy acorde a las necesidades del mundo agrario</td>
+  </tr>
+
+  <tr>
+    <td> Camila Cuellar </td>
+    <td> Estudiante y consumidora agraria </td>
+    <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmjoha%20(2).png"></td>
+    <td>Si es claro, especialmente porque las personas van a poder estar en constante interacción para suplantar esas necesidades.</td>
+    <td>Este prototipo se caracteriza principalmente por las herramientas que se emplean para solucionar las problemáticas de la economía agraria </td>
   </tr>
 
   <tr>
