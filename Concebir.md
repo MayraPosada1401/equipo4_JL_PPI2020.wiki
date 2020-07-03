@@ -19,12 +19,7 @@
 ## Validación de usuarios
 <!DOCTYPE html>
 <head>
-<style>
-img{
-height:300px;
-}
 
-</style>
 </head>
 <body>
 <table>
