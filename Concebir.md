@@ -110,36 +110,32 @@
     <td> Gladis Elena Álvarez Diosa</td>
     <td> Independiente y consumidora </td>
     <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmgladis%20(2).png"></td>
-    <td> Es importante porque dará apertura al campo del saber campesino, va a permitir que conozcamos más del agro y como se dan los procesos de los 
-    diferentes productos que están en los mercados.</td>
-    <td> Al campesino y compradas, por supuesto a los usuarios porque podremos estar más informados de los procesos de calidad de los productos que 
-    cultivan ellos.</td>
+    <td> Me parece claro y considero que si cubre ese problema al igual que muestra el interés no únicamente de fortalecimiento de mercados sino de enseñanza hacia todo publico</td>
+    <td> Realmente no tengo alguna, pues siento que lo que posee y la forma de manejo del prototipo es muy acorde a las necesidades del mundo agrario</td>
   </tr>
 
   <tr>
     <td> Fabiola Narváez</td>
     <td> Psicóloga y administradora agrícola </td>
     <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmfabiola%20(2).png"></td>
-    <td> Me parece claro y considero que si cubre ese problema al igual que muestra el interés no únicamente de fortalecimiento de mercados sino de enseñanza hacia todo publico</td>
-    <td> Realmente no tengo alguna, pues siento que lo que posee y la forma de manejo del prototipo es muy acorde a las necesidades del mundo agrario</td>
+    <td>Si es claro, especialmente porque las personas van a poder estar en constante interacción para suplantar esas necesidades.</td>
+    <td>Este prototipo se caracteriza principalmente por las herramientas que se emplean para solucionar las problemáticas de la economía agraria </td>
   </tr>
 
   <tr>
     <td> Camila Cuellar </td>
     <td> Estudiante y consumidora agraria </td>
     <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmjoha%20(2).png"></td>
-    <td>Si es claro, especialmente porque las personas van a poder estar en constante interacción para suplantar esas necesidades.</td>
-    <td>Este prototipo se caracteriza principalmente por las herramientas que se emplean para solucionar las problemáticas de la economía agraria </td>
-  </tr>
+    <td>Desde mi concepción el prototipo es claro, especialmente las funciones que cumple y es la que se distribuye este.</td>
+    <td>Dicho prototipo tiene como objetivo unificar y la forma en que está constituido va a permitir que se obtenga una respuesta a esos problemas con tan alto impacto en el mundo agrícola. </td>
+    </tr>
 
   <tr>
     <td> Johana Posada Álvarez </td>
     <td> Ingeniera financiera de riesgos y consumidora agraria </td>
     <td ><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmcamila%20(2).png"></td>
-    <td> La idea del proyecta abarca a toda la población en general  o se centra solo en algunos y esos es muy importante porque la economía y enseñanza 
-    agraria somos todos los que conformamos una sociedad.</td>
-    <td> Considero que un público en general, el campesino obtendrá un precio justo por sus producidos, el comprador un precio accesible y la canasta 
-    familiar podrá acceder a estos por un buen precio.</td>
+    <td> Es claro cómo se soluciona el problema, especialmente porque se abarcan las raíces de este, no solo es la capa externa sino la interna que lo involucra</td>
+    <td> Es un prototipo asertivo, que se adapta a todo tipo de público, algo que es realmente importante pues este prototipo no hace una clasificación de clases.</td>
   </tr>
 
 </table>
