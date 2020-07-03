@@ -17,6 +17,7 @@
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/camina%20(2).png)
 
 ## Validación de usuarios
+<!DOCTYPE html>
 <style>
 .img{
 display:inline-block;
@@ -26,6 +27,7 @@ box-sizing: border-box 2px;
 padding: 40px;
 margin-bottom:106px;}
 </style>
+<body>
 <table>
   <tr>
     <th>Nombre de usuario</th>
@@ -85,4 +87,5 @@ margin-bottom:106px;}
   </tr>
 
 </table>
-
+</body>
+</html>
