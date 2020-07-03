@@ -19,7 +19,7 @@
 ## Validación de usuarios
 <style>
 .imagen{
-height:100px;}
+height:300px;}
 </style>
 <table>
   <tr>
