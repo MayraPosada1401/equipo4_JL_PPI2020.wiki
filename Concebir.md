@@ -81,15 +81,9 @@
   </tr>
 
 </table>
-</body>
-</html>
 
 ## Validación de usuarios 2
-<!DOCTYPE html>
-<head>
 
-</head>
-<body>
 <table>
   <tr>
     <th>Nombre de usuario</th>
