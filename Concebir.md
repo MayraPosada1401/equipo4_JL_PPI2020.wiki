@@ -20,7 +20,7 @@
 <!DOCTYPE html>
 <head>
 <style>
-.img{
+img{
 display:inline-block;
 margin: auto;
 background-color:#D2F7FB  ;
