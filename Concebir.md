@@ -18,6 +18,7 @@
 
 ## Validación de usuarios
 <!DOCTYPE html>
+<head>
 <style>
 .img{
 display:inline-block;
@@ -26,7 +27,9 @@ background-color:#D2F7FB  ;
 box-sizing: border-box 2px;
 padding: 40px;
 margin-bottom:106px;}
+
 </style>
+</head>
 <body>
 <table>
   <tr>
