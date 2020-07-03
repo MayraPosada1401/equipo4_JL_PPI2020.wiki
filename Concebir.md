@@ -58,7 +58,7 @@
   <tr>
     <td> Camila Cuellar </td>
     <td> Estudiante y consumidora agraria </td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmjoha%20(2).png"></td>
     <td>Es útil porque especialmente el campesino podrá acceder más abiertamente a los mercados principales, pues es evidente que se hace complejo para 
     el acudir y acceder a estos principalmente por estar en la ciudad</td>
     <td> Especialmente el campesino, la razón es que él se ha visto por afectado por la baja demanda de sus productos y por esto debe usar 
