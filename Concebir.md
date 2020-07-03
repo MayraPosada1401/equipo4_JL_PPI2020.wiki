@@ -38,7 +38,7 @@
   <tr>
     <td> Gladis Elena Álvarez Diosa</td>
     <td> Independiente y consumidora </td>
-    <td>img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmgladis%20(2).png"</td>
+    <td>img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmjesus%20(2).png"</td>
     <td> Es importante porque dará apertura al campo del saber campesino, va a permitir que conozcamos más del agro y como se dan los procesos de los 
     diferentes productos que están en los mercados.</td>
     <td> Al campesino y compradas, por supuesto a los usuarios porque podremos estar más informados de los procesos de calidad de los productos que 
