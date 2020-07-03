@@ -16,6 +16,4 @@
 
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/camina%20(2).png)
 
-* Validación con al menos 5 usuarios.
-
 **Pitch** de Identificación del problema a resolver (22/Jun-26/Jun):
