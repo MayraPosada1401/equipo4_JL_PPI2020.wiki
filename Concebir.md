@@ -78,7 +78,7 @@ height:300px;
   <tr>
     <td> Johana Posada Álvarez </td>
     <td> Ingeniera financiera de riesgos y consumidora agraria </td>
-    <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmcamila%20(2).png"></td>
+    <td height:300px><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmcamila%20(2).png"></td>
     <td> La idea del proyecta abarca a toda la población en general  o se centra solo en algunos y esos es muy importante porque la economía y enseñanza 
     agraria somos todos los que conformamos una sociedad.</td>
     <td> Considero que un público en general, el campesino obtendrá un precio justo por sus producidos, el comprador un precio accesible y la canasta 
