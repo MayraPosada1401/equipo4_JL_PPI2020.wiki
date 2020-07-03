@@ -21,7 +21,8 @@
 <head>
 <style>
 img{
-height:300px;}
+height:300px;
+}
 
 </style>
 </head>
