@@ -21,12 +21,7 @@
 <head>
 <style>
 img{
-display:inline-block;
-margin: auto;
-background-color:#D2F7FB  ;
-box-sizing: border-box 2px;
-padding: 40px;
-margin-bottom:106px;}
+height:300px;}
 
 </style>
 </head>
