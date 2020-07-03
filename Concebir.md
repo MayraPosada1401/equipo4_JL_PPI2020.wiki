@@ -38,7 +38,7 @@
   <tr>
     <td> Gladis Elena Álvarez Diosa</td>
     <td> Independiente y consumidora </td>
-    <td></td>
+    <td><img src=""></td>
     <td> Es importante porque dará apertura al campo del saber campesino, va a permitir que conozcamos más del agro y como se dan los procesos de los 
     diferentes productos que están en los mercados.</td>
     <td> Al campesino y compradas, por supuesto a los usuarios porque podremos estar más informados de los procesos de calidad de los productos que 
@@ -48,7 +48,7 @@
   <tr>
     <td> Fabiola Narváez</td>
     <td> Psicóloga y administradora agrícola </td>
-    <td></td>
+    <td><img src=""></td>
     <td> Considero que el acompañamiento que proporcionaran entidades especialidades será una gran iniciativa, pues el campesino se siente muy vulnerable 
     en cuestión de apoyo para el desarrollo de sus productos</td>
     <td> Pienso que a un público en general, pues el proyecto busca dar un apoyo a los diferentes individuos y el campo colombiano es un sector de suma 
@@ -58,7 +58,7 @@
   <tr>
     <td> Camila Cuellar </td>
     <td> Estudiante y consumidora agraria </td>
-    <td> </td>
+    <td><img src=""></td>
     <td>Es útil porque especialmente el campesino podrá acceder más abiertamente a los mercados principales, pues es evidente que se hace complejo para 
     el acudir y acceder a estos principalmente por estar en la ciudad</td>
     <td> Especialmente el campesino, la razón es que él se ha visto por afectado por la baja demanda de sus productos y por esto debe usar 
@@ -68,7 +68,7 @@
   <tr>
     <td> Johana Posada Álvarez </td>
     <td> Ingeniera financiera de riesgos y consumidora agraria </td>
-    <td> </td>
+    <td><img src=""></td>
     <td> La idea del proyecta abarca a toda la población en general  o se centra solo en algunos y esos es muy importante porque la economía y enseñanza 
     agraria somos todos los que conformamos una sociedad.</td>
     <td> Considero que un público en general, el campesino obtendrá un precio justo por sus producidos, el comprador un precio accesible y la canasta 
