@@ -108,7 +108,7 @@
     <td> Realmente no tengo alguna, pues siento que lo que posee y la forma de manejo del prototipo es muy acorde a las necesidades del mundo agrario</td>
   </tr>
 
-  <tr">
+  <tr>
     <td> Fabiola Narváez</td>
     <td> Psicóloga y administradora agrícola </td>
     <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmfabiola%20(2).png"></td>
@@ -122,7 +122,7 @@
     <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmjoha%20(2).png"></td>
     <td>Desde mi concepción el prototipo es claro, especialmente las funciones que cumple y es la que se distribuye este.</td>
     <td>Dicho prototipo tiene como objetivo unificar y la forma en que está constituido va a permitir que se obtenga una respuesta a esos problemas con tan alto impacto en el mundo agrícola. </td>
-    </tr>
+  </tr>
 
   <tr>
     <td> Johana Posada Álvarez </td>
