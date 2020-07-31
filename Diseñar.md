@@ -1,3 +1,5 @@
+# Prototipo de Baja Fidelidad
+
 # Historias de Usuarios y Criterios de Aceptación
 
 ## Historia y Criterio 1-2
@@ -6,3 +8,5 @@
 ## Historia y Criterio 7-8
 
 # Mapa de Historias de Usuarios
+
+# Prototipo de Alta Fidelidad
