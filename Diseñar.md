@@ -45,10 +45,10 @@ https://marvelapp.com/prototype/8i9814h
 * Poder comunicarse a través del chat privado con el vendedor
     </td>
     <td>Comprador</td>
+    <td> Comprador:
 * Reseña (Nombre, región de compra, tiempo en el aplicativo, calificación)
 * Datos de Cuenta
 * Ofertas
-    <td> Comprador:
     </td>
   </tr>
 
