@@ -20,6 +20,8 @@ https://marvelapp.com/prototype/8i9814h
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%201.png)
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%202.png)
 
+## Cuadro de objetos aplicando la metodología OOUX
+
 ## Flujo de Tareas
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%201.PNG)
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%202.PNG)
