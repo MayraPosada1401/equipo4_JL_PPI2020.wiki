@@ -53,10 +53,26 @@ https://marvelapp.com/prototype/8i9814h
   </tr>
 
   <tr>
-    <td> <img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/1.PNG"</td>
-    <td> Independiente y consumidora </td>
-    <td> Al campesino y compradas, por supuesto a los usuarios porque podremos estar más informados de los procesos de calidad de los productos que 
-    cultivan ellos.</td>
+    <td> Productos:
+> Comprado a través de medios virtuales o físicos
+> Imprimir o mostrar una factura de compra
+> Mostrar opciones de pago
+> Ingresar datos para una validación
+> Actualizar datos para la facturación
+> Confirmar pedido
+> Seguimiento del pedido
+> Opinar del producto ya recibido y su proceso de llegada
+    </td>
+
+    <td> Productos </td>
+
+    <td> Productos:
+> Perfil del producto (Proveniencia - Vendedor)
+> Proceso y fabricación del producto
+> Oferta
+> Moda y tendencia
+> Calidad
+    </td>
   </tr>
 
   <tr>
