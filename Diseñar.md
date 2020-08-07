@@ -76,13 +76,26 @@ https://marvelapp.com/prototype/8i9814h
   </tr>
 
   <tr>
-    <td> Fabiola Narváez</td>
-    <td> Psicóloga y administradora agrícola </td>
-    <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmfabiola%20(2).png"></td>
-    <td> Considero que el acompañamiento que proporcionaran entidades especialidades será una gran iniciativa, pues el campesino se siente muy vulnerable 
-    en cuestión de apoyo para el desarrollo de sus productos</td>
-    <td> Pienso que a un público en general, pues el proyecto busca dar un apoyo a los diferentes individuos y el campo colombiano es un sector de suma 
-    importancia para el país </td>
+    <td> Perfil Vendedor - Campesino
+1. Loguearse como campesino
+2. Escoger y asistir a cursos virtuales de su elección
+3. Acceso a foros de profundización de cursos
+4. Ponerse en contacto con los administradores
+5. Ver ofertas propuestas por los compradores
+6. Montar productos
+7. Acceso a un juego de reconocimiento del campo
+8. Hablar con el comprador a través de un chat
+  </td>
+
+    <td> Campesino </td>
+   
+    <td> Campesino:
+1. Perfil (Información personal de registro)
+2. Almacenamiento de datos, al subir el producto
+3. Valoración de atención al cliente
+4. Área de ventas
+    </td>
+
   </tr>
 
   <tr>
