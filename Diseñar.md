@@ -32,8 +32,9 @@ https://marvelapp.com/prototype/8i9814h
     <th>Acciones</th>
     <th>Objeto</th>
     <th>Contenido</th>
+    <th>Metadatos</th>
+    <th>Objetos relacionados</th>
   </tr>
-
   <tr>
     <td> Perfil de Comprador: 
 * Ingresar o loguearse como comprador
@@ -49,6 +50,17 @@ https://marvelapp.com/prototype/8i9814h
 * Reseña (Nombre, región de compra, tiempo en el aplicativo, calificación)
 * Datos de Cuenta
 * Ofertas
+    </td>
+    <td> Comprador:
+* Favoritos
+* Siguiendo
+* Tendencia
+* Valoración - Estrella
+    </td>
+    <td> Comprador:
+* Campesino
+* Mapa
+* Productos
     </td>
   </tr>
 
@@ -71,6 +83,17 @@ https://marvelapp.com/prototype/8i9814h
 > Moda y tendencia
 > Calidad
     </td>
+   <td> Productos:
+> Lo más nuevo
+> Lo más antiguo
+> Valoración
+> Mercado
+    </td>
+    <td> Comprador:
+> Campesino
+> Comprador
+> Mapa
+    </td>
   </tr>
 
   <tr>
@@ -91,6 +114,19 @@ https://marvelapp.com/prototype/8i9814h
 3. Valoración de atención al cliente
 4. Área de ventas
     </td>
+    <td> Campesino:
+1. Ofertas principales
+2. Seguidores - Favoritos
+3. Demanda del mercado
+4. Valoración de atención por parte de otros usuarios
+5. Siguiendo cursos
+    </td>
+    <td> Campesino:
+1. Comprador
+2. Capacitador
+3. Mapa
+4. Productos
+    </td>
   </tr>
 
   <tr>
@@ -109,6 +145,14 @@ https://marvelapp.com/prototype/8i9814h
 * Calificación profesional
 * Contenido educativo
     </td>
+    <td>Capacitador:
+* Tendencias de cursos y contenidos subidos
+* Valoraciones de cursos
+* Seguidores
+    </td>
+    <td>Capacitador:
+* Campesino
+    </td>
   </tr>
 
   <tr>
@@ -126,6 +170,17 @@ https://marvelapp.com/prototype/8i9814h
 3. Baja demanda de productos, para mejorar una comercialización
 4. Contenido educativo
 5. Filtro para identificar los productos destacados y mostrarlos al público
+    </td>
+    <td> Mapa:
+1. Mayores tendencias en sectores del mapa
+2. Demanda
+3. Mercado
+4. Ofertas
+    </td>
+    <td> Mapa:
+1. Campesino
+2. Comprador
+4. Productos
     </td>
   </tr>
 </table>
