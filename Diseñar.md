@@ -120,12 +120,12 @@ https://marvelapp.com/prototype/8i9814h
 5. Acceder a otros campos de la aplicación
     </td>
     <td> Mapa</td>
+    <td> Mapa:
 1. Contenidos de diversos productos de las diferentes regiones
 2. Mapa interactivo y gráfico
 3. Baja demanda de productos, para mejorar una comercialización
 4. Contenido educativo
 5. Filtro para identificar los productos destacados y mostrarlos al público
-    <td> Mapa:
     </td>
   </tr>
 </table>
