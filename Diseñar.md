@@ -63,9 +63,7 @@ https://marvelapp.com/prototype/8i9814h
 > Seguimiento del pedido
 > Opinar del producto ya recibido y su proceso de llegada
     </td>
-
     <td> Productos </td>
-
     <td> Productos:
 > Perfil del producto (Proveniencia - Vendedor)
 > Proceso y fabricación del producto
@@ -86,38 +84,50 @@ https://marvelapp.com/prototype/8i9814h
 7. Acceso a un juego de reconocimiento del campo
 8. Hablar con el comprador a través de un chat
   </td>
-
     <td> Campesino </td>
-   
     <td> Campesino:
 1. Perfil (Información personal de registro)
 2. Almacenamiento de datos, al subir el producto
 3. Valoración de atención al cliente
 4. Área de ventas
     </td>
-
   </tr>
 
   <tr>
-    <td> Camila Cuellar </td>
-    <td> Estudiante y consumidora agraria </td>
-    <td><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmjoha%20(2).png"></td>
-    <td>Es útil porque especialmente el campesino podrá acceder más abiertamente a los mercados principales, pues es evidente que se hace complejo para 
-    el acudir y acceder a estos principalmente por estar en la ciudad</td>
-    <td> Especialmente el campesino, la razón es que él se ha visto por afectado por la baja demanda de sus productos y por esto debe usar 
-    intermediarios, con el proyecto esto se puede disolver </td>
+    <td> Capacitador:
+* Subir videos, conferencias, clases, imágenes y textos afines al curso
+* Recibir calificaciones de los campesinos
+* Crear foros
+* Loguearse como capacitador
+* Eliminar cursos
+* Subir cursos
+    </td>
+    <td> Capacitador </td>
+    <td>Capacitador:
+* Perfil - (Reseña, calificación en el aplicativo, cursos ofrecidos...)
+* Área afín
+* Calificación profesional
+* Contenido educativo
+    </td>
   </tr>
 
   <tr>
-    <td> Johana Posada Álvarez </td>
-    <td> Ingeniera financiera de riesgos y consumidora agraria </td>
-    <td ><img src="https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/firmcamila%20(2).png"></td>
-    <td> La idea del proyecta abarca a toda la población en general  o se centra solo en algunos y esos es muy importante porque la economía y enseñanza 
-    agraria somos todos los que conformamos una sociedad.</td>
-    <td> Considero que un público en general, el campesino obtendrá un precio justo por sus producidos, el comprador un precio accesible y la canasta 
-    familiar podrá acceder a estos por un buen precio.</td>
+    <td> Mapa:
+1. Loguearse como administrador
+2. Editar información del producto
+3. Modificar base de datos de acuerdo a la moda de la aplicación en venta de productos
+4. Generar herramientas interactivas
+5. Acceder a otros campos de la aplicación
+    </td>
+    <td> Mapa</td>
+1. Contenidos de diversos productos de las diferentes regiones
+2. Mapa interactivo y gráfico
+3. Baja demanda de productos, para mejorar una comercialización
+4. Contenido educativo
+5. Filtro para identificar los productos destacados y mostrarlos al público
+    <td> Mapa:
+    </td>
   </tr>
-
 </table>
 </body>
 
