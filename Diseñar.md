@@ -42,7 +42,7 @@ https://marvelapp.com/prototype/8i9814h
 * Visualizar zonas de compra y sus productos más reconocidos
 * Comentar acerca de la atención del vendedor
 * Dar opiniones de la aplicación
-* Ponerse en contacto con los administradores
+* Contactar a los administradores
 * Poder comunicarse a través del chat privado con el vendedor
     </td>
     <td>Comprador</td>
@@ -50,12 +50,12 @@ https://marvelapp.com/prototype/8i9814h
 * Reseña (Nombre, región de compra, tiempo en el aplicativo, calificación)
 * Datos de Cuenta
 * Ofertas
+* Favoritos (productos y vendedor)
     </td>
     <td> Comprador:
-* Favoritos
-* Siguiendo
+* Perfil
+* Actualización de datos
 * Tendencia
-* Valoración - Estrella
     </td>
     <td> Comprador:
 * Campesino
@@ -66,13 +66,12 @@ https://marvelapp.com/prototype/8i9814h
 
   <tr>
     <td> Productos:
-> Comprado a través de medios virtuales o físicos
-> Imprimir o mostrar una factura de compra
+> Imprimir o mostrar una factura de venta
 > Mostrar opciones de pago
-> Ingresar datos para una validación
+> Ingresar datos para una validación de datos
 > Actualizar datos para la facturación
 > Confirmar pedido
-> Seguimiento del pedido
+> Hacer seguimiento del pedido
 > Opinar del producto ya recibido y su proceso de llegada
     </td>
     <td> Productos </td>
@@ -84,12 +83,11 @@ https://marvelapp.com/prototype/8i9814h
 > Calidad
     </td>
    <td> Productos:
-> Lo más nuevo
-> Lo más antiguo
-> Valoración
-> Mercado
+> Productos más vendidos (mapa)
+> Productos menos vendidos (mapa)
+> Productos de alza o baja producción
     </td>
-    <td> Comprador:
+    <td> Productos:
 > Campesino
 > Comprador
 > Mapa
@@ -100,26 +98,24 @@ https://marvelapp.com/prototype/8i9814h
     <td> Perfil Vendedor - Campesino
 1. Loguearse como campesino
 2. Escoger y asistir a cursos virtuales de su elección
-3. Acceso a foros de profundización de cursos
-4. Ponerse en contacto con los administradores
+3. Acceder a foros de profundización de cursos
+4. Establecer contacto con los administradores
 5. Ver ofertas propuestas por los compradores
 6. Montar productos
-7. Acceso a un juego de reconocimiento del campo
-8. Hablar con el comprador a través de un chat
+7. Acordar precios con el comprador
   </td>
     <td> Campesino </td>
     <td> Campesino:
-1. Perfil (Información personal de registro)
+1. Perfil (Información personal de registro, tiempo en la aplicación)
 2. Almacenamiento de datos, al subir el producto
 3. Valoración de atención al cliente
 4. Área de ventas
     </td>
     <td> Campesino:
-1. Ofertas principales
-2. Seguidores - Favoritos
-3. Demanda del mercado
-4. Valoración de atención por parte de otros usuarios
-5. Siguiendo cursos
+1. Más vendido
+2. Perfil
+3. Actualización de datos
+4. Mis valoraciones
     </td>
     <td> Campesino:
 1. Comprador
@@ -135,7 +131,6 @@ https://marvelapp.com/prototype/8i9814h
 * Recibir calificaciones de los campesinos
 * Crear foros
 * Loguearse como capacitador
-* Eliminar cursos
 * Subir cursos
     </td>
     <td> Capacitador </td>
@@ -146,9 +141,9 @@ https://marvelapp.com/prototype/8i9814h
 * Contenido educativo
     </td>
     <td>Capacitador:
-* Tendencias de cursos y contenidos subidos
-* Valoraciones de cursos
-* Seguidores
+* Mejores valoraciones de cursos
+* Actualización de datos
+* Perfil
     </td>
     <td>Capacitador:
 * Campesino
@@ -157,11 +152,9 @@ https://marvelapp.com/prototype/8i9814h
 
   <tr>
     <td> Mapa:
-1. Loguearse como administrador
-2. Editar información del producto
-3. Modificar base de datos de acuerdo a la moda de la aplicación en venta de productos
-4. Generar herramientas interactivas
-5. Acceder a otros campos de la aplicación
+1. Editar información de productos
+2. Modificar base de datos de acuerdo a la moda de la aplicación en venta de productos
+3. Acceder a otros campos de la aplicación
     </td>
     <td> Mapa</td>
     <td> Mapa:
@@ -172,17 +165,44 @@ https://marvelapp.com/prototype/8i9814h
 5. Filtro para identificar los productos destacados y mostrarlos al público
     </td>
     <td> Mapa:
-1. Mayores tendencias en sectores del mapa
-2. Demanda
-3. Mercado
-4. Ofertas
+1. Demanda
+2. Ofertas
     </td>
     <td> Mapa:
 1. Campesino
 2. Comprador
-4. Productos
+3. Productos
     </td>
   </tr>
+
+<tr>
+    <td> Cursos:
+* Calificar cursos
+* Ver cursos
+* Visualizar cursos de interés
+* Subir cursos
+* Confirmar cursos
+* Visualizar cursos terminados y en proceso
+* Seguir curso
+    </td>
+    <td> Cursos </td>
+    <td>Cursos:
+* Documentación de introducción
+* Videos de temas relacionados a cada curso
+* Documentales y clases magistrales
+* Contenido educativo
+* Comunidad de intercambio de información de cursos
+    </td>
+    <td>Cursos:
+* Valoraciones de cursos
+* Los más vistos
+    </td>
+    <td>Cursos:
+* Campesino
+* Capacitador
+    </td>
+  </tr>
+
 </table>
 </body>
 
