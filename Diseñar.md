@@ -214,3 +214,6 @@ https://marvelapp.com/prototype/68bbgfg
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%202.png)
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%203.PNG)
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%204.PNG)
+
+## Validación de usuarios
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/WhatsApp%20Image%202020-08-13%20at%208.12.10%20PM.jpeg)
