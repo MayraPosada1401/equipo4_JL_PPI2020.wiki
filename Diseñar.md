@@ -211,6 +211,5 @@ https://marvelapp.com/prototype/8i9814h
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%202.PNG)
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%203.PNG)
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%204.PNG)
-
 # Prototipo de Alta Fidelidad
 En proceso
