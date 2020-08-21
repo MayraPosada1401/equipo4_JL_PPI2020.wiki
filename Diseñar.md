@@ -22,6 +22,8 @@ https://marvelapp.com/prototype/68bbgfg
 # Mapa de Historias de Usuarios
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%201.png)
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%202.png)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%203.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%204.PNG)
 
 ## Cuadro de objetos aplicando la metodología OOUX
 
@@ -216,4 +218,4 @@ https://marvelapp.com/prototype/68bbgfg
 ![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%204.PNG)
 
 ## Validación de usuarios
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/WhatsApp%20Image%202020-08-13%20at%208.12.10%20PM.jpeg)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/validaci%C3%B3n2.PNG)
