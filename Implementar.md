@@ -16,20 +16,17 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
     <th>Datos</th>
   </tr>      
 
-      <tr>
-        <td>POST</td>
-        <td>/logincomprador</td>
-        <td>{
-        "usuario" : string,
-        "contraseña" : string
-        }
-        </td>
-        <td>
-	{
-        "auth": boolean,
-        "status": string,
-        "token": string
-        }
-        </td>
-      </tr>
-    </table>
+  <tr>
+    <td>POST</td>
+    <td>/logincomprador</td>
+    <td>{
+     "usuario" : string,
+     "contraseña" : string}
+    </td>
+    <td>{
+     "auth": boolean,
+     "status": string,
+     "token": string}
+     </td>
+  </tr>
+</table>
