@@ -222,6 +222,34 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
   </tr>
 </table>
 
+<table>
+      <caption>Nombre: Crear curso</caption>
+      <caption>Objetivo: El capacitador publica una información con algunos contenidos de enseñanza</caption>
+
+  <tr>
+    <th>Método</th>
+    <th>Url</th>
+    <th>Parámetros</th>
+    <th>Datos</th>
+  </tr>      
+
+  <tr>
+    <td>POST</td>
+    <td>/crearcurso</td>
+    <td>{
+     “nombre”:string,
+     “material”:”multimedia”,
+     “descripcion”: string}
+    </td>
+    <td>{
+     "auth": boolean,
+     "status": string,
+     "token": string}
+     </td>
+  </tr>
+</table>
+
+
 ### Campesino
 <table>
       <caption>Nombre: Iniciar sesión Campesino</caption>
