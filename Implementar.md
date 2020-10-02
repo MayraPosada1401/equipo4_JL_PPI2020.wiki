@@ -90,8 +90,7 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
     “rol agrario”: string,
     “durante cuánto tiempo ha sido comprador”: date;
     “frecuencia de compra”: string,
-    “productos de mayor atención”: string,
-}
+    “productos de mayor atención”: string,}
     </td>
     <td>{
      "auth": boolean,
@@ -101,6 +100,7 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
   </tr>
 </table>
 
+### Capacitador
 
 <table>
       <caption>Nombre: Iniciar sesión Capacitador</caption>
