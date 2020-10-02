@@ -6,7 +6,8 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
 ## Inventario de servicios backend
 
 <table>
-      <caption>Números del uno al doce</caption>
+      <caption>Nombre: Iniciar sesión Comprador</caption>
+      <caption>Objetivo: El usuario ingresa usuario y contraseña para poder autenticarse y acceder a las funcionalidades de la aplicación</caption>
       <tr>
         <td>uno</td>
         <td>dos</td>
