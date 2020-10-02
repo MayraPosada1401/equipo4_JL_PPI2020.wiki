@@ -249,6 +249,31 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
   </tr>
 </table>
 
+<table>
+      <caption>Nombre: Crear foro</caption>
+      <caption>Objetivo: El capacitador desarrolla este punto y crea un foro activo y online para una fecha y hora.</caption>
+
+  <tr>
+    <th>Método</th>
+    <th>Url</th>
+    <th>Parámetros</th>
+    <th>Datos</th>
+  </tr>      
+
+  <tr>
+    <td>POST</td>
+    <td>/crearforo</td>
+    <td>{
+     “fecha”:date,
+     “hora”:hour}
+    </td>
+    <td>{
+     "auth": boolean,
+     "status": string,
+     "token": string}
+     </td>
+  </tr>
+</table>
 
 ### Campesino
 <table>
