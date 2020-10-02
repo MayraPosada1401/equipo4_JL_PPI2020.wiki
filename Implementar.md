@@ -354,10 +354,10 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
   </tr>      
 
   <tr>
-    <td>PUT</td>
+    <td>POST</td>
     <td>/valoracióncurso</td>
     <td>{ 
-    “estrellas” 
+    “estrellas”: calification; 
     “opinión”: string,}
     </td>
     <td>{
