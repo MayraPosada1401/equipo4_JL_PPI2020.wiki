@@ -284,3 +284,33 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
   </tr>
 </table>
 
+<table>
+      <caption>Nombre: Actualizar Datos Campesino</caption>
+      <caption>Objetivo: El usuario tiene la posibilidad de actualizar sus datos, para un mayor informe y registro de seguimiento</caption>
+
+  <tr>
+    <th>Método</th>
+    <th>Url</th>
+    <th>Parámetros</th>
+    <th>Datos</th>
+  </tr>      
+
+  <tr>
+    <td>PUT</td>
+    <td>/actualizacióncampesino</td>
+    <td>{ 
+    “nombre-apellido”:string;       
+    “teléfono”: int,
+    “correo”: string,
+    “municipio de producción”: string,
+    “rol agrario”: string,
+    “durante cuánto tiempo ha producido”: date;
+    “frecuencia de producción”: string}
+    </td>
+    <td>{
+     "auth": boolean,
+     "status": string,
+     "token": string}
+     </td>
+  </tr>
+</table>
