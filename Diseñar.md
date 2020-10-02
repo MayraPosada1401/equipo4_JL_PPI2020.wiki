@@ -7,23 +7,23 @@ https://marvelapp.com/prototype/68bbgfg
 # Historias de Usuarios y Criterios de Aceptación
 
 ## Historia y Criterio 1-2
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Historia%201.PNG)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Criterio%201.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Historia%201.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Criterio%201.PNG)
 ## Historia y Criterio 3-4
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Historia%202.PNG)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Criterio%202.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Historia%202.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Criterio%202.PNG)
 ## Historia y Criterio 5-6
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Historia%203.PNG)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Criterio%203.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Historia%203.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Criterio%203.PNG)
 ## Historia y Criterio 7-8
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Historia%204.PNG)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Criterio%204.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Historia%204.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Criterio%204.PNG)
 
 # Mapa de Historias de Usuarios
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%201.png)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%202.png)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%203.PNG)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Mapa%204.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Mapa%201.png)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Mapa%202.png)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Mapa%203.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Mapa%204.PNG)
 
 ## Cuadro de objetos aplicando la metodología OOUX
 
@@ -212,10 +212,10 @@ https://marvelapp.com/prototype/68bbgfg
 </body>
 
 ## Flujo de Tareas
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%201.PNG)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%202.png)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%203.PNG)
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/Flujo%20de%20tareas%204.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Flujo%20de%20tareas%201.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Flujo%20de%20tareas%202.png)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Flujo%20de%20tareas%203.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/Flujo%20de%20tareas%204.PNG)
 
 ## Validación de usuarios
-![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/validaci%C3%B3n2.PNG)
+![](https://github.com/MayraPosada1401/equipo4_JL_PPI2020/blob/master/imagenes(cuadrantes)/validaci%C3%B3n2.PNG)
