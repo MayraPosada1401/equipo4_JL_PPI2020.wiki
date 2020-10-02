@@ -8,24 +8,28 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
 <table>
       <caption>Nombre: Iniciar sesión Comprador</caption>
       <caption>Objetivo: El usuario ingresa usuario y contraseña para poder autenticarse y acceder a las funcionalidades de la aplicación</caption>
+
+  <tr>
+    <th>Método</th>
+    <th>Url</th>
+    <th>Parámetros</th>
+    <th>Datos</th>
+  </tr>      
+
       <tr>
-        <td>uno</td>
-        <td>dos</td>
-        <td>tres</td>
-      </tr>
-      <tr>
-        <td>cuatro</td>
-        <td>cinco</td>
-        <td>seis</td>
-      </tr>
-      <tr>
-        <td>siete</td>
-        <td>ocho</td>
-        <td>nueve</td>
-      </tr>
-      <tr>
-        <td>diez</td>
-        <td>once</td>
-        <td>doce</td>
+        <td>POST</td>
+        <td>/logincomprador</td>
+        <td>{
+        "usuario" : string,
+        "contraseña" : string
+        }
+        </td>
+        <td>
+	{
+        "auth": boolean,
+        "status": string,
+        "token": string
+        }
+        </td>
       </tr>
     </table>
