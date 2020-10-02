@@ -312,3 +312,32 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
      </td>
   </tr>
 </table>
+
+<table>
+      <caption>Nombre: Subir Producto </caption>
+      <caption>Objetivo: El campesino publica la información del producto para que los compradores accedan a su información </caption>
+
+  <tr>
+    <th>Método</th>
+    <th>Url</th>
+    <th>Parámetros</th>
+    <th>Datos</th>
+  </tr>      
+
+  <tr>
+    <td>PUT</td>
+    <td>/subirproducto</td>
+    <td>{ 
+    “nombre del producto”: string;       
+    “imagen del producto”: image,
+    “imagen del proceso”: image,
+    “tipo de producto”: string,
+    “precio”: double }
+    </td>
+    <td>{
+     "auth": boolean,
+     "status": string,
+     "token": string}
+     </td>
+  </tr>
+</table>
