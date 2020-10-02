@@ -32,6 +32,40 @@ https://app.lucidchart.com/invitations/accept/328e62f8-2727-4195-9ff1-ed39a977b1
 </table>
 
 <table>
+      <caption>Nombre: Registro nuevo Comprador</caption>
+      <caption>Objetivo: El usuario si es nuevo puede registrarse y llenar los campos para estar en la página y tener mayor accesibilidad </caption>
+
+  <tr>
+    <th>Método</th>
+    <th>Url</th>
+    <th>Parámetros</th>
+    <th>Datos</th>
+  </tr>      
+
+  <tr>
+    <td>POST</td>
+    <td>/registrocomprador</td>
+    <td>{ 
+    “nombre-apellido”:string;       
+    “teléfono”: int,
+    “correo”: string,
+    “municipio de compra”: string,
+    “rol agrario”: string,
+    “durante cuánto tiempo ha sido comprador”: date;
+    “frecuencia de compra”: string,
+    “productos de mayor atención”: string,
+    “usuario”: string,
+    “contraseña”: string}
+    </td>
+    <td>{
+     "auth": boolean,
+     "status": string,
+     "token": string}
+     </td>
+  </tr>
+</table>
+
+<table>
       <caption>Nombre: Iniciar sesión Capacitador</caption>
       <caption>Objetivo: El usuario ingresa usuario y contraseña para poder autenticarse y acceder a las funcionalidades de la aplicación</caption>
 
